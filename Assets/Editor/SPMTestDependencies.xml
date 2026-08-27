@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<dependencies>
+  <remoteSwiftPackage url="https://github.com/AppLovin/AppLovin-MAX-Swift-Package" version="13.6.4">
+    <swiftPackage name="AppLovinSDK" />
+  </remoteSwiftPackage>
+</dependencies>
